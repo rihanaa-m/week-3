@@ -37,8 +37,12 @@ ACIS is entering an aggressive growth phase in the South African motor insurance
 
 ### Portfolio loss ratio
 
-- The **overall portfolio loss ratio** is driven by a long tail of high-severity claims; a small share of policies contributes disproportionately to total claims.
+- **Overall portfolio loss ratio ≈ 1.05** (claims slightly exceed premiums in aggregate over the period).
+- **Claim frequency ≈ 0.28%** of policy-month records have `TotalClaims > 0` (sparse but high-impact when claims occur).
 - **Loss ratio varies by Province, VehicleType, and Gender**, supporting regional and segment-specific pricing reviews rather than a single national rate card.
+  - Highest provinces by loss ratio (top 3): Gauteng (~1.22), KwaZulu-Natal (~1.08), Western Cape (~1.06).
+  - **Heavy Commercial** vehicle type shows the highest loss ratio (~1.63) among major types.
+  - **Female** policies show lower loss ratio (~0.82) than **Male** (~0.88) in this snapshot — to be validated statistically in Task 3.
 
 ### Distributions & outliers
 
