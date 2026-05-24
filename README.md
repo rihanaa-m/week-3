@@ -12,7 +12,6 @@
 | `data/raw/` | Raw CSV (**DVC-tracked**, not in Git) |
 | `data/processed/` | Cleaned CSV (**DVC-tracked**) |
 | `analysis_outputs/task1/` | Saved EDA figures |
-| `reports/interim_report.md` | Interim submission write-up |
 | `tests/` | Pytest suite (CI) |
 | `.github/workflows/ci.yml` | Lint + tests on push/PR |
 
@@ -92,7 +91,6 @@ ruff check src tests
 ## Interim submission checklist
 
 - [ ] `main` includes merged Task 1 + Task 2  
-- [ ] `reports/interim_report.md` (business context, EDA findings, DVC setup)  
 - [ ] GitHub repo link shared with tutors  
 
 ## Data source
